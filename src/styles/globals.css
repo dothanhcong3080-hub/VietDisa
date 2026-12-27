@@ -1,0 +1,91 @@
+@theme {
+  --color-moss: #183B37;
+  --color-moss-hover: #122D2A;
+  --color-moss-soft: #23504B;
+  --color-paper: #F5F1E8;
+  --color-paper-deep: #EBE4D6;
+  --color-card: #FFFEFA;
+  --color-ink: #282C29;
+  --color-ink-muted: #5A605B;
+  --color-bronze: #B69A63;
+  --color-terracotta: #A7674C;
+  --color-status-success: #1F5B42;
+  --color-status-warning: #8C631C;
+  --color-status-error: #9B362A;
+  --font-serif: "Noto Serif", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #F5F1E8;
+  --bg-card: #FFFEFA;
+  --border-hairline: rgba(40, 44, 41, 0.12);
+  --border-strong: rgba(40, 44, 41, 0.22);
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: #282C29;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: #282C29;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Subtle handmade giấy dó paper texture overlay without hurting legibility */
+.paper-grain {
+  background-image: radial-gradient(rgba(40, 44, 41, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible focus ring using bronze/moss */
+:focus-visible {
+  outline: 2px solid #183B37;
+  outline-offset: 2px;
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Quiet scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EBE4D6;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(24, 59, 55, 0.28);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(24, 59, 55, 0.45);
+}

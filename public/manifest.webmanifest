@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "VietDisa Space",
+  "short_name": "VietDisa",
+  "description": "Học tập và thực hành di sản Việt — Thanh Âm & Tự Tại, Trà Việt, Thư pháp Việt và Lao tác thủ công.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#183B37",
+  "background_color": "#F5F1E8",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

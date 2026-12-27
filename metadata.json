@@ -1,0 +1,6 @@
+{
+  "name": "VIETDISA SPACE",
+  "description": "Học tập và thực hành di sản Việt — Khóa học Thanh Âm & Tự Tại, Trà Việt, Thư pháp và Lao tác thủ công.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
